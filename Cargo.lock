@@ -621,7 +621,7 @@ dependencies = [
 [[package]]
 name = "cairo-air"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "bincode 1.3.3",
  "bzip2",
@@ -1304,8 +1304,7 @@ dependencies = [
 [[package]]
 name = "cairo-vm"
 version = "3.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "38fb2559063ab5f35c1596b6b79a8a18809306a419a3cbd141c2149639386da9"
+source = "git+https://github.com/madara-alliance/cairo-vm?tag=madara-0.14.3-1#1e623a4109e1408c675c5ee9ad82c5b382d067dd"
 dependencies = [
  "anyhow",
  "bitvec",
@@ -1370,7 +1369,7 @@ dependencies = [
 [[package]]
 name = "circuit-cairo-verifier"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "cairo-air",
  "circuit-common",
@@ -1388,7 +1387,7 @@ dependencies = [
 [[package]]
 name = "circuit-common"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "circuits",
  "circuits-stark-verifier",
@@ -1402,7 +1401,7 @@ dependencies = [
 [[package]]
 name = "circuit-prover"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "circuit-common",
  "circuit-verifier",
@@ -1423,7 +1422,7 @@ dependencies = [
 [[package]]
 name = "circuit-serialize"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "circuits",
  "circuits-stark-verifier",
@@ -1433,7 +1432,7 @@ dependencies = [
 [[package]]
 name = "circuit-verifier"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "circuit-common",
  "circuits",
@@ -1448,10 +1447,10 @@ dependencies = [
 [[package]]
 name = "circuits"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "blake2",
- "hashbrown 0.15.5",
+ "hashbrown 0.17.0",
  "indexmap",
  "itertools 0.12.1",
  "num-traits",
@@ -1462,10 +1461,10 @@ dependencies = [
 [[package]]
 name = "circuits-stark-verifier"
 version = "0.1.0"
-source = "git+https://github.com/starkware-libs/stwo-circuits?rev=5ef951a1#5ef951a12727e3489a2ee991c580a5b925c59c69"
+source = "git+https://github.com/madara-alliance/stwo-circuits?tag=madara-0.14.3-1#e8e638ac24caeaa3ce80dcbbbe7ce277b434bc03"
 dependencies = [
  "circuits",
- "hashbrown 0.15.5",
+ "hashbrown 0.17.0",
  "indexmap",
  "itertools 0.12.1",
  "num-traits",
@@ -1983,8 +1982,8 @@ version = "1.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "843fba2746e448b37e26a819579957415c8cef339bf08564fe8b7ddbd959573c"
 dependencies = [
- "crc32fast",
  "miniz_oxide",
+ "zlib-rs",
 ]
 
 [[package]]
@@ -2180,11 +2179,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0de51e6874e94e7bf76d726fc5d13ba782deca734ff60d5bb2fb2607c7406555"
 dependencies = [
  "cfg-if",
+ "js-sys",
  "libc",
  "r-efi 6.0.0",
  "rand_core 0.10.1",
  "wasip2",
  "wasip3",
+ "wasm-bindgen",
 ]
 
 [[package]]
@@ -2240,7 +2241,6 @@ dependencies = [
  "allocator-api2",
  "equivalent",
  "foldhash 0.1.5",
- "serde",
 ]
 
 [[package]]
@@ -2778,6 +2778,18 @@ name = "new_debug_unreachable"
 version = "1.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
+
+[[package]]
+name = "nix"
+version = "0.31.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+dependencies = [
+ "bitflags",
+ "cfg-if",
+ "cfg_aliases",
+ "libc",
+]
 
 [[package]]
 name = "nom"
@@ -4124,7 +4136,7 @@ checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 [[package]]
 name = "stwo"
 version = "2.2.0"
-source = "git+https://github.com/starkware-libs/stwo?rev=489a0f3e#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
+source = "git+https://github.com/madara-alliance/stwo?tag=madara-0.14.3-1#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
 dependencies = [
  "blake2",
  "blake3",
@@ -4133,7 +4145,7 @@ dependencies = [
  "dashmap",
  "educe 0.5.11",
  "fnv",
- "hashbrown 0.15.5",
+ "hashbrown 0.17.0",
  "hex",
  "indexmap",
  "itertools 0.12.1",
@@ -4152,7 +4164,7 @@ dependencies = [
 [[package]]
 name = "stwo-air-utils"
 version = "2.2.0"
-source = "git+https://github.com/starkware-libs/stwo?rev=489a0f3e#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
+source = "git+https://github.com/madara-alliance/stwo?tag=madara-0.14.3-1#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
 dependencies = [
  "bytemuck",
  "itertools 0.12.1",
@@ -4164,7 +4176,7 @@ dependencies = [
 [[package]]
 name = "stwo-air-utils-derive"
 version = "2.2.0"
-source = "git+https://github.com/starkware-libs/stwo?rev=489a0f3e#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
+source = "git+https://github.com/madara-alliance/stwo?tag=madara-0.14.3-1#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
 dependencies = [
  "itertools 0.13.0",
  "proc-macro2",
@@ -4175,7 +4187,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-adapter"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "anyhow",
  "bincode 2.0.1",
@@ -4200,7 +4212,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-common"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "bytemuck",
  "itertools 0.12.1",
@@ -4219,7 +4231,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-prover"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -4252,7 +4264,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-serialize"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "starknet-ff",
  "stwo",
@@ -4262,7 +4274,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-serialize-derive"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "quote",
  "syn 2.0.117",
@@ -4271,7 +4283,7 @@ dependencies = [
 [[package]]
 name = "stwo-cairo-utils"
 version = "1.2.2"
-source = "git+https://github.com/starkware-libs/stwo-cairo?rev=9b6be271#9b6be2710e4d7124bc93fe80a5af36556d42ed29"
+source = "git+https://github.com/madara-alliance/stwo-cairo?tag=madara-0.14.3-1#8ea5aa84175bd958147bd157038fbe353a56b1b9"
 dependencies = [
  "env_logger",
  "log",
@@ -4282,9 +4294,9 @@ dependencies = [
 [[package]]
 name = "stwo-constraint-framework"
 version = "2.2.0"
-source = "git+https://github.com/starkware-libs/stwo?rev=489a0f3e#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
+source = "git+https://github.com/madara-alliance/stwo?tag=madara-0.14.3-1#489a0f3ee44a59e03944ad9aa4f3e5a91a3d3f08"
 dependencies = [
- "hashbrown 0.15.5",
+ "hashbrown 0.17.0",
  "itertools 0.12.1",
  "num-traits",
  "rand 0.8.6",
@@ -4397,7 +4409,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.2",
+ "getrandom 0.3.4",
  "once_cell",
  "rustix",
  "windows-sys",
@@ -4652,6 +4664,12 @@ dependencies = [
  "tracing-core",
  "tracing-log",
 ]
+
+[[package]]
+name = "typed-path"
+version = "0.13.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9ce898823d8cd0f028662d2f349694b1af0a5cc9be83f1d213a00d3147445e1e"
 
 [[package]]
 name = "typeid"
@@ -5117,15 +5135,25 @@ dependencies = [
 
 [[package]]
 name = "zip"
-version = "0.6.6"
+version = "9.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "760394e246e4c28189f19d488c058bf16f564016aefac5d32bb1f3b51d5e9261"
+checksum = "ec2e3161de27091f18a831d9494e9c53378a34833af5c1dda35ad85849da18d6"
 dependencies = [
- "byteorder",
  "crc32fast",
- "crossbeam-utils",
  "flate2",
+ "getrandom 0.4.2",
+ "indexmap",
+ "memchr",
+ "nix",
+ "typed-path",
+ "windows-sys",
 ]
+
+[[package]]
+name = "zlib-rs"
+version = "0.6.10"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7e4ed0bf7436019eef56a2c8f4a7a7b420b63852ef94040b93a82877682feb14"
 
 [[package]]
 name = "zmij"

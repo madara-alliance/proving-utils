@@ -31,20 +31,20 @@ cairo-vm = { workspace = true, features = [
 ] }
 
 # stwo cairo
-cairo-air = { git = "https://github.com/starkware-libs/stwo-cairo", rev = "9b6be271" }
-stwo-cairo-serialize = { git = "https://github.com/starkware-libs/stwo-cairo", rev = "9b6be271" }
-stwo-cairo-common = { git = "https://github.com/starkware-libs/stwo-cairo", rev = "9b6be271" }
+cairo-air = { git = "https://github.com/madara-alliance/stwo-cairo", tag = "madara-0.14.3-1" }
+stwo-cairo-serialize = { git = "https://github.com/madara-alliance/stwo-cairo", tag = "madara-0.14.3-1" }
+stwo-cairo-common = { git = "https://github.com/madara-alliance/stwo-cairo", tag = "madara-0.14.3-1" }
 
 # stwo circuits
-circuit-cairo-verifier = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
-circuits-stark-verifier = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
-circuits = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
-circuit-serialize = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
-circuit-common = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
-circuit-verifier = { git = "https://github.com/starkware-libs/stwo-circuits", rev = "5ef951a1" }
+circuit-cairo-verifier = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
+circuits-stark-verifier = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
+circuits = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
+circuit-serialize = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
+circuit-common = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
+circuit-verifier = { git = "https://github.com/madara-alliance/stwo-circuits", tag = "madara-0.14.3-1" }
 
 # stwo
-stwo = { git = "https://github.com/starkware-libs/stwo", rev = "489a0f3e" }
+stwo = { git = "https://github.com/madara-alliance/stwo", tag = "madara-0.14.3-1" }
 
 [dev-dependencies]
 ctor.workspace = true
@@ -53,4 +53,4 @@ rstest.workspace = true
 tempfile.workspace = true
 tracing-subscriber.workspace = true
 privacy-prove = { path = "../privacy_prove" }
-stwo = { git = "https://github.com/starkware-libs/stwo", rev = "489a0f3e", features = ["parallel"] }
+stwo = { git = "https://github.com/madara-alliance/stwo", tag = "madara-0.14.3-1", features = ["parallel"] }
